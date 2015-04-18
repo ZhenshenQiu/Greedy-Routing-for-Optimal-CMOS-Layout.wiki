@@ -9,7 +9,7 @@ Then you will see a reminder and just click “yes” and you will enter the lay
 
 #Comparison with Cadence Virtuoso
 For most of the case, my solution is as optimal as the result of the Cadence Virtuoso. 
-For some cases, e.g, OUT = ~((D*(((((F+G)*(I+J))+(K*L*M))*H)+(N*O))*E)+(A*B*C)), my solution has 2 more tracks than that of Cadence Virtuoso.
+For some cases, e.g, **OUT = ~((D*(((((F+G)*(I+J))+(K*L*M))*H)+(N*O))*E)+(A*B*C))**, my solution has 2 more tracks than that of Cadence Virtuoso.
 
 ##My Solution
 ![](https://github.com/ZhenshenQiu/Greedy-Routing-for-Optimal-CMOS-Layout/blob/master/Figs/f20.png)
